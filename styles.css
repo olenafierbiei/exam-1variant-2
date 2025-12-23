@@ -157,3 +157,152 @@ h2 {
   font-size: 40px;
   color: #212353;
 }
+
+.features {
+  padding: 80px 0 80px 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.features h2 {
+  margin: 50px;
+}
+
+.features p {
+  margin-bottom: 80px;
+}
+
+.grid-container {
+  display: grid;
+  gap: 60px;
+  grid-template-columns: repeat(2, 1fr);
+  grid-template-rows: repeat(2, 1fr);
+  height: 100vh;
+
+}
+
+@media (max-width: 760px) {
+  .grid-container {
+    grid-template-columns: 1fr;
+    gap: 10px;
+  }
+}
+
+.grid-container {
+  margin-left: 60px;
+}
+
+.features1 {
+  position: relative;
+  width: 650px;
+  height: 400px;
+
+}
+
+.foto-features {
+  position: absolute;
+  top: 50%;
+  left: 0%;
+  transform: translate(-50%, -50%);
+  width: auto;
+
+}
+
+.info-featur {
+  width: 400px;
+  height: 400px;
+  background-color: #F6F0FD;
+  padding: 62px 70px 62px 110px;
+  text-align: left;
+  border-radius: 50px;
+}
+
+.info-featur h3 {
+  font-family: Work Sans;
+  font-weight: 400;
+  font-size: 24px;
+  color: #212353;
+  padding-bottom: 20px;
+}
+
+.info-featur a {
+  text-decoration: none;
+  font-family: Montserrat;
+  font-weight: 700;
+  font-style: Bold;
+  font-size: 16px;
+  letter-spacing: 0.5px;
+  color: #212353;
+}
+
+#search_data {
+  background-color: #F0FAF9;
+}
+
+#print_out {
+  background-color: #FEF0F8;
+}
+
+#security_cod {
+  background-color: #EAF6FC;
+}
+
+.testimonials {
+  background-color: #93afec;
+  border-radius: 50px;
+  max-width: auto;
+  height: auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-top: 80px;
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  grid-template-rows: 1fr;
+}
+
+.reviews-cards {
+  background-color: #FFFFFF;
+  border-radius: 50px;
+  margin: 70px;
+}
+
+.info-person {
+  text-align: left;
+  margin: 50px 30px 50px 135px;
+  position: relative;
+}
+
+.info-person h4 {
+  font-family: Montserrat;
+  font-weight: 500;
+  font-style: Medium;
+  font-size: 16px;
+  color: #212353;
+
+}
+
+.reviews-cards img {
+  position: absolute;
+  transform: translate(22%, 52%);
+}
+
+footer {
+  margin: 120px 0 120px 0;
+}
+
+.heading {
+  display: flex;
+  justify-content: space-between;
+}
+
+.button-footer {
+  display: flex;
+  gap: 40px;
+  transform: translate(30%, 30%);
+  margin-right: 162px;
+}
