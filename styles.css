@@ -35,6 +35,11 @@ header {
   color: #8A40EE;
 }
 
+.button-header {
+  display: flex;
+  gap: 20px;
+}
+
 .buttons-simple {
   font-family: Montserrat;
   font-weight: 500;
@@ -269,6 +274,7 @@ h2 {
   background-color: #FFFFFF;
   border-radius: 50px;
   margin: 70px;
+  border: 1px solid #9C69E2;
 }
 
 .info-person {
@@ -286,9 +292,22 @@ h2 {
 
 }
 
+.info-person a {
+  text-decoration: none;
+  font-family: Montserrat;
+  font-weight: 500;
+  font-size: 14px;
+  letter-spacing: 0.01px;
+  vertical-align: middle;
+  color: #9C69E2;
+
+}
+
 .reviews-cards img {
   position: absolute;
   transform: translate(22%, 52%);
+  border: 1px solid #9C69E2;
+  border-radius: 50px;
 }
 
 footer {
@@ -305,4 +324,130 @@ footer {
   gap: 40px;
   transform: translate(30%, 30%);
   margin-right: 162px;
+}
+
+.button-footer .buttons-colors {
+  font-family: Montserrat;
+  font-weight: 500;
+  font-style: Medium;
+  font-size: 16px;
+  letter-spacing: 0.5px;
+  color: #FFFFFF;
+  border-radius: 20px;
+  border: 2px solid #F063B8;
+  height: 50px;
+  width: 210px;
+  background-color: #F063B8;
+  cursor: pointer;
+}
+
+.button-footer .buttons-colors:hover {
+  background-color: #EB4BAB;
+}
+
+.navigation {
+  display: flex;
+  justify-content: space-between;
+}
+
+.navigation h5 {
+  display: flex;
+  gap: 10px;
+  font-family: Montserrat;
+  font-weight: 600;
+  font-size: 20px;
+  color: #212353;
+}
+
+#span-h5 {
+  transform: translateY(10%);
+}
+
+.nav1 h6 {
+  font-family: Montserrat;
+  font-weight: 600;
+  font-size: 16px;
+  vertical-align: middle;
+  color: #212353;
+}
+
+#adres p {
+  font-family: Montserrat;
+  font-weight: 500;
+  font-size: 16px;
+  letter-spacing: 1;
+  color: #212353;
+  line-height: 2;
+}
+
+#adres p a {
+  text-decoration: none;
+  color: #212353;
+}
+
+
+li {
+  list-style-type: none;
+
+  line-height: 2;
+}
+
+li a {
+  font-family: Montserrat;
+  font-weight: 500;
+  font-style: Medium;
+  font-size: 16px;
+  color: #212353;
+  text-decoration: none;
+}
+
+li a:hover {
+  color: #8A40EE;
+}
+
+#social1 ul {
+  display: flex;
+  list-style: none;
+  gap: 10px;
+  padding-left: 0;
+}
+
+li a svg circle {
+  fill: #c9c9cc;
+  stroke: #c9c9cc;
+  stroke-width: 1px;
+  opacity: 1;
+  transition: all 0.3s ease;
+}
+
+li a svg path {
+  fill: white;
+  transition: all 0.3s ease;
+}
+
+li a:hover #facebook circle {
+  fill: white;
+  stroke: #3B5998;
+}
+
+li a:hover #facebook path {
+  fill: #3B5998;
+}
+
+li a:hover #twitter circle {
+  fill: white;
+  stroke: #00ACEE;
+}
+
+li a:hover #twitter path {
+  fill: #00ACEE;
+}
+
+li a:hover #instagram circle {
+  fill: white;
+  stroke: #C13584;
+}
+
+li a:hover #instagram path {
+  fill: #C13584;
 }
