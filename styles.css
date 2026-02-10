@@ -1,5 +1,9 @@
 body {
-  margin: 20px 215px 20px 215px;
+  margin: 0;
+  padding: 20px;
+  max-width: 1200px;
+  margin: 0 auto;
+  overflow-x: hidden;
 }
 
 header {
@@ -183,7 +187,8 @@ h2 {
   gap: 60px;
   grid-template-columns: repeat(2, 1fr);
   grid-template-rows: repeat(2, 1fr);
-  height: 100vh;
+  min-height: 100vh;
+  margin-top: 50px;
 
 }
 
@@ -200,9 +205,11 @@ h2 {
 
 .features1 {
   position: relative;
-  width: 650px;
-  height: 400px;
-
+  width: 100%;
+  /* Займає доступне місце в колонці */
+  max-width: 650px;
+  min-height: 400px;
+  margin: 0 auto;
 }
 
 .foto-features {
@@ -211,15 +218,17 @@ h2 {
   left: 0%;
   transform: translate(-50%, -50%);
   width: auto;
+  z-index: 2;
 
 }
 
 .info-featur {
-  width: 400px;
-  height: 400px;
-  background-color: #F6F0FD;
-  padding: 62px 70px 62px 110px;
-  text-align: left;
+  width: 100%;
+  /* Гнучка ширина */
+  box-sizing: border-box;
+  /* Щоб падінги не роздували блок */
+  padding: 50px 50px 50px 120px;
+  /* Більше місця зліва для іконки */
   border-radius: 50px;
 }
 
